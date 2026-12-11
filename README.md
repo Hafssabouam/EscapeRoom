@@ -140,9 +140,11 @@ Principe : un seul script du joueur (`Interactor`) utilise n'importe quel objet 
 ## 7. Vidéos de démonstration
 Vidéo 1, partie complète (victoire) : (lien à ajouter)
 Introduction, livre (mot CANDLE), bougies, poème, symboles, petite clé, armoire et note (code 7314), coffre, clé de sortie, porte, écran de victoire avec le temps.
+https://drive.google.com/file/d/1OXffxpL8mGm9UkuJZf2opaVnHF-_5eWl/view?usp=sharing
 
 Vidéo 2, points de test et défaite : (lien à ajouter)
 Erreurs (mauvais mot, mauvais symbole, mauvais code), message à moins de 2,5 m, porte verrouillée sans clé, appuis répétés sur E, test à 30 et 144 images par seconde (touches 1 et 2), champ vide dans l'Inspector (erreur dans la Console), rechargement avec R, puis temps écoulé (rouge, murs qui se referment, Game Over)
+https://drive.google.com/file/d/1z5g0N8d6PnHvAsgeN2zDcUcM-eG3UkyG/view?usp=drive_link
 
 ## 8. Bogues connus et limites
 - Le code de la note ne peut être lu qu'une fois : un joueur qui l'oublie ne peut plus finir la partie.
